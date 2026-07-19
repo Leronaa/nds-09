@@ -1,0 +1,65 @@
+{
+  "name": "LEGO Star Wars III - The Clone Wars (Europe) (EnFrDeEsItDa)",
+  "system": "nds",
+  "file": "lego-star-wars-iii-the-clone-wars-europe-enfrdeesitda.zip",
+  "size": 114495213,
+  "md5": "edeb04ac5b37dec44eb8550fe68745a0",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "lego-star-wars-iii-the-clone-wars-europe-enfrdeesitda.zip.part000",
+      "size": 10485760,
+      "md5": "2083933645b919bdf0a8da8206c3a8e1"
+    },
+    {
+      "name": "lego-star-wars-iii-the-clone-wars-europe-enfrdeesitda.zip.part001",
+      "size": 10485760,
+      "md5": "34f7721c67643e8a90ce5c1c358d289f"
+    },
+    {
+      "name": "lego-star-wars-iii-the-clone-wars-europe-enfrdeesitda.zip.part002",
+      "size": 10485760,
+      "md5": "7224f2150128dded50a71701e87e8f7b"
+    },
+    {
+      "name": "lego-star-wars-iii-the-clone-wars-europe-enfrdeesitda.zip.part003",
+      "size": 10485760,
+      "md5": "57186163aad690eaa60b8811f2b5ae36"
+    },
+    {
+      "name": "lego-star-wars-iii-the-clone-wars-europe-enfrdeesitda.zip.part004",
+      "size": 10485760,
+      "md5": "f5e9c115f8226b97900f3c4d92688d60"
+    },
+    {
+      "name": "lego-star-wars-iii-the-clone-wars-europe-enfrdeesitda.zip.part005",
+      "size": 10485760,
+      "md5": "b0b6412d5da445a005f710c351d94b4c"
+    },
+    {
+      "name": "lego-star-wars-iii-the-clone-wars-europe-enfrdeesitda.zip.part006",
+      "size": 10485760,
+      "md5": "033cd7723e114112819400cdbbf7ff95"
+    },
+    {
+      "name": "lego-star-wars-iii-the-clone-wars-europe-enfrdeesitda.zip.part007",
+      "size": 10485760,
+      "md5": "b05460dfb12cfd740cabc59ad2b5a0b3"
+    },
+    {
+      "name": "lego-star-wars-iii-the-clone-wars-europe-enfrdeesitda.zip.part008",
+      "size": 10485760,
+      "md5": "74519ec74d3e070c89cb0f6eed28511e"
+    },
+    {
+      "name": "lego-star-wars-iii-the-clone-wars-europe-enfrdeesitda.zip.part009",
+      "size": 10485760,
+      "md5": "4d296c6ef88231282658e2fc085e7d7b"
+    },
+    {
+      "name": "lego-star-wars-iii-the-clone-wars-europe-enfrdeesitda.zip.part010",
+      "size": 9637613,
+      "md5": "34f4afd641d05f0e0c4250c9a6aa0e0a"
+    }
+  ]
+}

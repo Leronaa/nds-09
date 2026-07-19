@@ -1,0 +1,45 @@
+{
+  "name": "LEGO Ninjago - The Videogame (Europe) (EnFrDeEsItNlDa) (Rev 1)",
+  "system": "nds",
+  "file": "lego-ninjago-the-videogame-europe-enfrdeesitnlda-rev-1.zip",
+  "size": 72594225,
+  "md5": "a1a92228373f15d1914de8444b210486",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "lego-ninjago-the-videogame-europe-enfrdeesitnlda-rev-1.zip.part000",
+      "size": 10485760,
+      "md5": "03e368e4576c4cd2fbb0aeaa74a96512"
+    },
+    {
+      "name": "lego-ninjago-the-videogame-europe-enfrdeesitnlda-rev-1.zip.part001",
+      "size": 10485760,
+      "md5": "1b813cc9c170dec2b16c78b1e981d466"
+    },
+    {
+      "name": "lego-ninjago-the-videogame-europe-enfrdeesitnlda-rev-1.zip.part002",
+      "size": 10485760,
+      "md5": "f1e3445bbbbca43b1d4088395d1af596"
+    },
+    {
+      "name": "lego-ninjago-the-videogame-europe-enfrdeesitnlda-rev-1.zip.part003",
+      "size": 10485760,
+      "md5": "b4cd948bcff86a3f728930946b008d13"
+    },
+    {
+      "name": "lego-ninjago-the-videogame-europe-enfrdeesitnlda-rev-1.zip.part004",
+      "size": 10485760,
+      "md5": "1ec22da478f9f3a9c53d54336e78712c"
+    },
+    {
+      "name": "lego-ninjago-the-videogame-europe-enfrdeesitnlda-rev-1.zip.part005",
+      "size": 10485760,
+      "md5": "64a9f66d9985bdb3a59ad7e63f7f3c85"
+    },
+    {
+      "name": "lego-ninjago-the-videogame-europe-enfrdeesitnlda-rev-1.zip.part006",
+      "size": 9679665,
+      "md5": "c28f2df2116f7c5a5e161385bb689e70"
+    }
+  ]
+}

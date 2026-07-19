@@ -1,0 +1,40 @@
+{
+  "name": "LEGO Star Wars - The Complete Saga (Europe) (EnFrDeEsItDa)",
+  "system": "nds",
+  "file": "lego-star-wars-the-complete-saga-europe-enfrdeesitda.zip",
+  "size": 55087297,
+  "md5": "fb19df4d0705d92b4578a8db1f315b1e",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "lego-star-wars-the-complete-saga-europe-enfrdeesitda.zip.part000",
+      "size": 10485760,
+      "md5": "11a4f27d134903932e1679b24bf24814"
+    },
+    {
+      "name": "lego-star-wars-the-complete-saga-europe-enfrdeesitda.zip.part001",
+      "size": 10485760,
+      "md5": "123361bb2fe3d31798637fbff24af792"
+    },
+    {
+      "name": "lego-star-wars-the-complete-saga-europe-enfrdeesitda.zip.part002",
+      "size": 10485760,
+      "md5": "341207e6ed0874daef7b757cb181d16a"
+    },
+    {
+      "name": "lego-star-wars-the-complete-saga-europe-enfrdeesitda.zip.part003",
+      "size": 10485760,
+      "md5": "61738dea13e8f3a4691635801b08f05e"
+    },
+    {
+      "name": "lego-star-wars-the-complete-saga-europe-enfrdeesitda.zip.part004",
+      "size": 10485760,
+      "md5": "6f4326d97cde035df4f7e8e580d431be"
+    },
+    {
+      "name": "lego-star-wars-the-complete-saga-europe-enfrdeesitda.zip.part005",
+      "size": 2658497,
+      "md5": "1e69515ce0a970c7c42043f15925d6b1"
+    }
+  ]
+}

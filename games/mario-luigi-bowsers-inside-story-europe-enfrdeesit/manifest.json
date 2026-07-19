@@ -1,0 +1,45 @@
+{
+  "name": "Mario  Luigi - Bowsers Inside Story (Europe) (EnFrDeEsIt)",
+  "system": "nds",
+  "file": "mario-luigi-bowsers-inside-story-europe-enfrdeesit.zip",
+  "size": 65709205,
+  "md5": "058716adf818751fd3bef60ba9727f28",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "mario-luigi-bowsers-inside-story-europe-enfrdeesit.zip.part000",
+      "size": 10485760,
+      "md5": "46d4c90ea094ff4ad4e97ec3ea9a0fe6"
+    },
+    {
+      "name": "mario-luigi-bowsers-inside-story-europe-enfrdeesit.zip.part001",
+      "size": 10485760,
+      "md5": "6124a7a1a15f1172e6057703a99c2eb2"
+    },
+    {
+      "name": "mario-luigi-bowsers-inside-story-europe-enfrdeesit.zip.part002",
+      "size": 10485760,
+      "md5": "4e7e8a9e0b39852cf46f611ae6ad3fd2"
+    },
+    {
+      "name": "mario-luigi-bowsers-inside-story-europe-enfrdeesit.zip.part003",
+      "size": 10485760,
+      "md5": "277166b22584955924654599bef1f20b"
+    },
+    {
+      "name": "mario-luigi-bowsers-inside-story-europe-enfrdeesit.zip.part004",
+      "size": 10485760,
+      "md5": "007c13362d9244859d104f1e9f32a650"
+    },
+    {
+      "name": "mario-luigi-bowsers-inside-story-europe-enfrdeesit.zip.part005",
+      "size": 10485760,
+      "md5": "9aff3302a327cc1cfdd79d6890ae8830"
+    },
+    {
+      "name": "mario-luigi-bowsers-inside-story-europe-enfrdeesit.zip.part006",
+      "size": 2794645,
+      "md5": "952e6ec62760600636d0f387a314ebda"
+    }
+  ]
+}

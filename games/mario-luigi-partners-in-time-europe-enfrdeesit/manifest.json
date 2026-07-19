@@ -1,0 +1,30 @@
+{
+  "name": "Mario  Luigi - Partners in Time (Europe) (EnFrDeEsIt)",
+  "system": "nds",
+  "file": "mario-luigi-partners-in-time-europe-enfrdeesit.zip",
+  "size": 41668744,
+  "md5": "376b631ac5e042f5dbd01570e0272204",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "mario-luigi-partners-in-time-europe-enfrdeesit.zip.part000",
+      "size": 10485760,
+      "md5": "6b4b982b8de4c3905137a2b89262b4e2"
+    },
+    {
+      "name": "mario-luigi-partners-in-time-europe-enfrdeesit.zip.part001",
+      "size": 10485760,
+      "md5": "9190582b486abc283c863393aaab56d2"
+    },
+    {
+      "name": "mario-luigi-partners-in-time-europe-enfrdeesit.zip.part002",
+      "size": 10485760,
+      "md5": "9b9c2c079d2992a400aeee66a5d91b17"
+    },
+    {
+      "name": "mario-luigi-partners-in-time-europe-enfrdeesit.zip.part003",
+      "size": 10211464,
+      "md5": "622276d2e78a323f477b380c129a8084"
+    }
+  ]
+}
